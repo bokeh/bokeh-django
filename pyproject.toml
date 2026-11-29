@@ -20,7 +20,7 @@ classifiers = [
 ]
 keywords = ["Bokeh", "Django", "Channels", "web", "visualization"]
 dependencies = [
-    "bokeh",
+    "bokeh<4",
     "django",
     "channels",
 ]

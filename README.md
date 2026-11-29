@@ -6,6 +6,8 @@ Both Bokeh and Django are web frameworks that can be used independently to build
 
 ## Installation
 
+`bokeh-django` requires Bokeh below 4. For Bokeh 4, see the [Django ASGI example](https://github.com/bokeh/bokeh/blob/branch-4.0/examples/server/api/asgi/django_embed.py) using Bokeh's built-in `BokehASGI`.
+
 ```commandline
 pip install bokeh-django
 ```
