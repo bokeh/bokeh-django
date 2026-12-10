@@ -333,7 +333,7 @@ class WSConsumer(AsyncWebsocketConsumer, ConsumerHelper):
                     else:
                         # buffer is bokeh.core.serialization.Buffer (Bokeh 3)
                         header = {'id': buffer.id}
-                        payload = buffer.data.tobytes()
+                        payload = buffer.to_bytes()
 
                     await self.send(text_data=json.dumps(header))
                     await self.send(bytes_data=payload)
